@@ -1,0 +1,17 @@
+<h2>Experience</h2>
+<div class="experience-list">
+  @for (role of roles; track role) {
+    <div class="experience-card">
+      <h3 class="role-title">{{ role.title }}</h3>
+      <h4 class="role-company">{{ role.company }} – {{ role.location }}</h4>
+      <p class="role-dates"><strong>{{ role.dates }}</strong></p>
+
+      <ul class="role-bullets">
+        @for (bullet of role.bullets; track bullet) {
+          <li>{{ bullet }}</li>
+        }
+      </ul>
+    </div>
+  }
+</div>
+<hr>

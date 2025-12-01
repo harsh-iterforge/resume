@@ -1,0 +1,8 @@
+<div class="resume-container">
+<app-header [data]="header"></app-header>
+<app-summary [summary]="content"></app-summary>
+<app-skills [items] = "skillItem"></app-skills>
+<app-achievements [achievement]="achItem"></app-achievements>
+<app-experince [roles]="roles"></app-experince>
+<app-interest  *ngIf="interestItem && interestItem.length > 0" [interest]="interestItem"></app-interest>
+</div>

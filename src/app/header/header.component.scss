@@ -1,0 +1,30 @@
+.resume-header {
+  text-align: center;
+  padding: 20px 0;
+
+  .name {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+    color: #222;
+  }
+
+  .designation {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 8px 0 15px 0;
+    color: #555;
+    text-align: justify;
+    text-align-last: center;     
+  }
+
+  .contact {
+    font-size: 14px;
+    color: #444;
+
+    .separator {
+      margin: 0 8px;
+      color: #888;
+    }
+  }
+}

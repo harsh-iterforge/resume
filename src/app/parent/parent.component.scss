@@ -1,0 +1,21 @@
+.resume-container {
+  width: 100%;            // allow shrinking on small screens
+  max-width: 800px;       // keep your A4 layout on desktop
+  margin: 0 auto;
+  padding: 20px 40px;
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  overflow-x: hidden;
+}
+@media (max-width: 768px) {
+  .resume-container {
+    width: 100%;
+    padding: 16px 20px;
+  }
+}

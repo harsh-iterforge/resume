@@ -1,0 +1,11 @@
+.summary {
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .summary {
+    font-size: 12px;
+  }
+}
